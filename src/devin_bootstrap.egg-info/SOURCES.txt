@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/__init__.py
+src/calculator.py
+src/data_structures.py
+src/file_utils.py
+src/string_utils.py
+src/validators.py
+src/devin_bootstrap.egg-info/PKG-INFO
+src/devin_bootstrap.egg-info/SOURCES.txt
+src/devin_bootstrap.egg-info/dependency_links.txt
+src/devin_bootstrap.egg-info/requires.txt
+src/devin_bootstrap.egg-info/top_level.txt
+tests/test_calculator.py
+tests/test_string_utils.py
